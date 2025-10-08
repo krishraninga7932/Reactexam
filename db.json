@@ -1,0 +1,68 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "roomNumber": "101",
+      "type": "Single",
+      "price": 1500,
+      "available": true,
+      "features": [
+        "WiFi",
+        "TV",
+        "Air Conditioning",
+        "Breakfast"
+      ],
+      "image": "https://images.pexels.com/photos/271639/pexels-photo-271639.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": "2",
+      "roomNumber": "102",
+      "type": "Double",
+      "price": 2500,
+      "available": false,
+      "features": [
+        "WiFi",
+        "Balcony",
+        "Mini Fridge"
+      ],
+      "image": "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+      "id": "3",
+      "roomNumber": "201",
+      "type": "Suite",
+      "price": 4000,
+      "available": true,
+      "features": [
+        "WiFi",
+        "Bathtub",
+        "Sea View",
+        "Room Service"
+      ],
+      "image": "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800"
+    }
+  ],
+  "reservations": [
+    {
+      "roomId": 101,
+      "guestName": "Om",
+      "checkIn": "2025-10-14",
+      "checkOut": "2025-10-15",
+      "id": "b3cf"
+    },
+    {
+      "roomId": 102,
+      "guestName": "Gajanan",
+      "checkIn": "2025-10-08",
+      "checkOut": "2025-10-14",
+      "id": "fecb"
+    },
+    {
+      "id": "313d",
+      "roomId": 201,
+      "guestName": "Ram",
+      "checkIn": "2025-10-15",
+      "checkOut": "2025-10-22"
+    }
+  ]
+}
